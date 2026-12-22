@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastRun": "2026-12-21T21:01:37.516843+00:00",
-    "count": 37
+    "lastRun": "2026-12-22T19:15:40.575369+00:00",
+    "count": 38
   },
   "candidates": [
     {
@@ -10,7 +10,7 @@
       "foundFrom": "NVIDIA Graduate Fellowships",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "2024",
@@ -18,7 +18,7 @@
       "foundFrom": "NVIDIA Graduate Fellowships",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "2025",
@@ -26,7 +26,7 @@
       "foundFrom": "NVIDIA Graduate Fellowships",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "2026",
@@ -34,7 +34,7 @@
       "foundFrom": "NVIDIA Graduate Fellowships",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Above and Beyond Project",
@@ -74,7 +74,7 @@
       "foundFrom": "SIGCHI Gary Marsden Awards",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "call for applications",
@@ -82,7 +82,7 @@
       "foundFrom": "SIGCHI Gary Marsden Awards",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Early Career Travel Grant",
@@ -90,7 +90,7 @@
       "foundFrom": "SIGHPC Travel Grants",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "ELIAS Mobility Program",
@@ -98,7 +98,7 @@
       "foundFrom": "ELLIS Mobility Programs",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "ELLIS Fellow, Scholar",
@@ -122,7 +122,15 @@
       "foundFrom": "SIGHPC Travel Grants",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "title": "Financial Assistance and Volunteering",
+      "url": "https://iclr.cc/Conferences/2027/FinancialAssistance",
+      "foundFrom": "ICLR DEI/Financial Assistance",
+      "firstSeen": "2026-12-22",
+      "status": "needs-review",
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Financial Assistance Application",
@@ -130,7 +138,7 @@
       "foundFrom": "NeurIPS Financial Assistance",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Funding Opportunities for Promoting AI Research",
@@ -146,7 +154,7 @@
       "foundFrom": "IJCAI",
       "firstSeen": "2026-10-23",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "GEM Fellowship",
@@ -154,7 +162,7 @@
       "foundFrom": "Adobe Research Fellowships",
       "firstSeen": "2026-10-23",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "https://pasc-conference.org/pasc27/about/early-career-travel-grants/",
@@ -162,7 +170,7 @@
       "foundFrom": "SIGHPC Travel Grants",
       "firstSeen": "2026-12-21",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "https://pasc-conference.org/pasc27/about/student-travel-grants/",
@@ -170,7 +178,7 @@
       "foundFrom": "SIGHPC Travel Grants",
       "firstSeen": "2026-12-21",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "https://pasc26.pasc-conference.org/about/student-travel-grants/",
@@ -186,7 +194,7 @@
       "foundFrom": "SIGHPC Travel Grants",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Learn more about the ELLIOT Mobility Initiative",
@@ -194,7 +202,7 @@
       "foundFrom": "ELLIS Mobility Programs",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Login",
@@ -210,7 +218,7 @@
       "foundFrom": "AISB Student Grants",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "past recipients of SIGHPC travel grants",
@@ -218,7 +226,7 @@
       "foundFrom": "SIGHPC Travel Grants",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Professional Grants",
@@ -226,7 +234,7 @@
       "foundFrom": "USENIX Grants",
       "firstSeen": "2026-12-16",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Professional Grants",
@@ -234,7 +242,7 @@
       "foundFrom": "USENIX Grants",
       "firstSeen": "2026-12-18",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Research-oriented Master’s scholarship for PhD candidates",
@@ -242,7 +250,7 @@
       "foundFrom": "ELLIS Mobility Programs",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Scholar Cohort 2026",
@@ -274,7 +282,7 @@
       "foundFrom": "USENIX Grants",
       "firstSeen": "2026-12-16",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Student Grants",
@@ -282,7 +290,7 @@
       "foundFrom": "USENIX Grants",
       "firstSeen": "2026-12-18",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Supporting academics working to create positive societal impact with technology Google's T&S Research team collaborates with experts across disciplines and affected populations to mitigate tech risks and drive positive societal outcomes. In 2023, Google provided unrestricted grants to support diverse research efforts related to Trust & Safety in technology. Learn more",
@@ -290,7 +298,7 @@
       "foundFrom": "Google Research Programs",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "title": "Travel Guidance page",
@@ -298,7 +306,7 @@
       "foundFrom": "SIGHPC Travel Grants",
       "firstSeen": "2026-09-12",
       "status": "needs-review",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     }
   ]
 }
